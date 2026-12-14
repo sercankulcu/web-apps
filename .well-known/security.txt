@@ -1,5 +1,4 @@
 Contact: mailto:sercankulcu@gmail.com
 Preferred-Languages: tr, en
 Canonical: https://dorukdayim.netlify.app/.well-known/security.txt
-Acknowledgments: https://dorukdayim.netlify.app/acknowledgments
-Expires: 2026-03-22T00:00:00Z
+Expires: 2027-12-31T00:00:00Z

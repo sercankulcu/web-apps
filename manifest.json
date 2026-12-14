@@ -8,7 +8,7 @@
   "theme_color": "#f0f0f0",
   "icons": [
     {
-      "src": "/icons/icon-60x60.png",
+      "src": "/icons/apple-touch-icon-60x60.png",
       "sizes": "60x60",
       "type": "image/png",
       "purpose": "any maskable"
@@ -20,7 +20,7 @@
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-76x76.png",
+      "src": "/icons/apple-touch-icon-76x76.png",
       "sizes": "76x76",
       "type": "image/png",
       "purpose": "any maskable"
@@ -32,7 +32,7 @@
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-120x120.png",
+      "src": "/icons/apple-touch-icon-120x120.png",
       "sizes": "120x120",
       "type": "image/png",
       "purpose": "any maskable"
@@ -54,7 +54,7 @@
       "type": "image/png"
     },
     {
-      "src": "/icons/icon-180x180.png",
+      "src": "/icons/apple-touch-icon-180x180.png",
       "sizes": "180x180",
       "type": "image/png"
     },
