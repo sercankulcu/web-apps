@@ -51,6 +51,11 @@ ekrana uygulama olarak eklenebilir.
 Her oyun bir HTML dosyası ile aynı adlı bir JavaScript dosyasından oluşur (`sudoku.html` +
 `sudoku.js`). Çerçeve ya da derleme adımı yoktur.
 
+- `data/`: kelime listeleri, soru ve fal metinleri (JavaScript modülleri olarak).
+- `assets/`: oyunların resimleri ve sesleri.
+
+Site kendi kendine yeter: hiçbir oyun verisini başka bir siteden yüklemez.
+
 ## Nasıl çalışır
 
 - **Statik site:** HTML, CSS ve düz JavaScript. `service-worker.js` ve `manifest.json` siteyi

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-dynamic-cache-v1.1.123';
+const CACHE_NAME = 'my-dynamic-cache-v1.2.0';
 
 self.addEventListener('fetch', event => {
   if (event.request.method === 'GET') {

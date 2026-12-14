@@ -1,4 +1,4 @@
-import { questions } from 'https://sercankulcu.github.io/game/iqtest.js';
+import { questions } from './data/iqtest.js';
 
 let currentQuestion = 0;
 let score = 0;
@@ -44,7 +44,11 @@ function loadQuestion() {
   updateProgressBar();
 }
 
+let answering = false; // soru geçişi sırasında gelen ikinci tıklamayı yok say
+
 function selectOption(index) {
+  if (answering || currentQuestion >= questions.length) return;
+  answering = true;
   const options = optionsContainer.children;
   for (let i = 0; i < options.length; i++) {
     options[i].classList.remove('selected');
@@ -58,7 +62,7 @@ function selectOption(index) {
   }
   currentQuestion++;
   if (currentQuestion < questions.length) {
-    setTimeout(loadQuestion, 500); // Wait 500ms before loading next question
+    setTimeout(() => { loadQuestion(); answering = false; }, 500); // Wait 500ms before loading next question
   } else {
     showResult();
   }
@@ -137,7 +141,7 @@ function generatePDF(iqScore, name) {
   const doc = new jsPDF('landscape'); // Set the document to landscape
 
   const img = new Image();
-  img.src = 'https://sercankulcu.github.io/game/IQ_Certificate.png';
+  img.src = '/assets/iq-certificate.png';
 
   img.onload = function () {
     const imgWidth = img.width;
@@ -153,15 +157,15 @@ function generatePDF(iqScore, name) {
     doc.addImage(img, 'PNG', 0, 0, scaledWidth, scaledHeight);
 
     doc.setFontSize(32);
-    doc.text(name.convertToEnglishUppercase(), 110, 100, null, null, 'center');
+    doc.text(name.convertToEnglishUppercase(), 148.5, 101, null, null, 'center');
     doc.setFontSize(20);
-    doc.text(`${iqScore}`, 140, 122, null, null, 'center');
+    doc.text(`${iqScore}`, 148.5, 124, null, null, 'center');
 
     const formattedDate = new Date().toLocaleDateString('en-EN', { year: 'numeric', month: 'long', day: 'numeric' });
 
-    doc.text(formattedDate, 140, 148, null, null, 'center');
+    doc.text(formattedDate, 148.5, 148, null, null, 'center');
 
-    doc.text(new Date().toLocaleDateString('en-EN', { weekday: 'long' }), 135, 158, null, null, 'center');
+    doc.text(new Date().toLocaleDateString('en-EN', { weekday: 'long' }), 148.5, 158, null, null, 'center');
 
     doc.save("iq_test_results.pdf");
   };

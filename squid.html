@@ -17,11 +17,11 @@
     <meta property="og:title" content="Kırmızı Işık, Yeşil Işık Oyunu">
     <meta property="og:description"
         content="Kırmızı Işık, Yeşil Işık oyunu. Yeşil ışıkta hareket et, kırmızı ışıkta dur!">
-    <meta property="og:image" content="https://sercankulcu.github.io/game/squid/front.png" />
+    <meta property="og:image" content="https://dorukdayim.netlify.app/icons/icon-1200x675.png" />
     <meta property="og:url" content="https://dorukdayim.netlify.app/redlightgreenlight.html">
     <meta property="og:type" content="game">
-    <meta property="og:image:width" content="80" />
-    <meta property="og:image:height" content="120" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
     <meta property="og:locale" content="tr_TR" />
     <meta property="og:site_name" content="DorukDayım">
 
@@ -29,7 +29,7 @@
     <meta name="twitter:title" content="Kırmızı Işık, Yeşil Işık Oyunu">
     <meta name="twitter:description"
         content="Kırmızı Işık, Yeşil Işık oyunu. Yeşil ışıkta hareket et, kırmızı ışıkta dur!">
-    <meta name="twitter:image" content="https://sercankulcu.github.io/game/squid/front.png" />
+    <meta name="twitter:image" content="https://dorukdayim.netlify.app/icons/icon-1200x675.png" />
     <meta name="twitter:image:alt" content="Kırmızı Işık, Yeşil Işık oyunu görseli" />
 
     <style>
@@ -85,11 +85,11 @@
         }
 
         #doll.green {
-            background-image: url('https://sercankulcu.github.io/game/squid/back.png');
+            background-image: url('/assets/squid/back.svg');
         }
 
         #doll.red {
-            background-image: url('https://sercankulcu.github.io/game/squid/front.png');
+            background-image: url('/assets/squid/front.svg');
         }
 
         .game-over .player {
@@ -115,7 +115,7 @@
             height: 150px;
             z-index: 1;
             background-size: contain;
-            background-image: url('https://sercankulcu.github.io/game/squid/tree.png');
+            background-image: url('/assets/squid/tree.svg');
         }
 
         #finishLine {
@@ -194,9 +194,9 @@
             <div id="doll" class="red"></div>
             <div id="finishLine"></div>
             <div class="guardian" id="guardianLeft"
-                style="background-image: url('https://sercankulcu.github.io/game/squid/guardian.png');"></div>
+                style="background-image: url('/assets/squid/guardian.svg');"></div>
             <div class="guardian" id="guardianRight"
-                style="background-image: url('https://sercankulcu.github.io/game/squid/guardian.png');"></div>
+                style="background-image: url('/assets/squid/guardian.svg');"></div>
         </div>
     </div>
     <div id="winModal" class="modal">
@@ -246,7 +246,7 @@
         </p>
     </div>
 
-    <audio id="redLightSound" src="https://sercankulcu.github.io/game/squid/audio.mp3" preload="auto"></audio>
+    <audio id="redLightSound" src="/assets/squid/red-light.wav" preload="auto"></audio>
 
     <script type="module" src="squid.js"></script>
 

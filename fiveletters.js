@@ -1,4 +1,4 @@
-import { wordsFiveLetters as words, allwordsFiveLetters as allwords } from 'https://sercankulcu.github.io/game/words-five-letters.js';
+import { wordsFiveLetters as words, allwordsFiveLetters as allwords } from './data/words-five-letters.js';
 
 const WORD_LENGTH = 5;
 const MAX_GUESSES = 6;

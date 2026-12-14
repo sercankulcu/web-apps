@@ -22,7 +22,7 @@ const translations = {
   }
 };
 
-import { fortunesTR, fortunesEN } from 'https://sercankulcu.github.io/game/fortuneteller.js';
+import { fortunesTR, fortunesEN } from './data/fortuneteller.js';
 
 const fortunes = isTurkish ? fortunesTR : fortunesEN;
 

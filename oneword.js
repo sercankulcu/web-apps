@@ -1,4 +1,4 @@
-import { words } from 'https://sercankulcu.github.io/game/birkelimewords.js';
+import { words } from './data/oneword-words.js';
 
 let score = 0;
 let letters = [];

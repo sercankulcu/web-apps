@@ -1,4 +1,4 @@
-import { words } from 'https://sercankulcu.github.io/game/hangman/hangmanwords.js';
+import { words } from './data/hangman-words.js';
 
 const messages = {
   tr: { win: 'Tebrikler!\nKazandınız!', lose: 'Kaybettiniz!\nDoğru kelime:', title: 'Adam Asmaca', score: 'Skor' },
@@ -66,7 +66,7 @@ function updateHangmanImage() {
   if (remainingGuesses < 0) {
     remainingGuesses = 0;
   }
-  hangmanImage.src = `https://sercankulcu.github.io/game/hangman/hangman-${6 - remainingGuesses}.png`;
+  hangmanImage.src = `/assets/hangman/hangman-${6 - remainingGuesses}.png`;
 }
 
 function checkWin() {

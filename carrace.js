@@ -88,7 +88,7 @@ function drawRoad() {
 }
 
 const carImage = new Image();
-carImage.src = 'https://sercankulcu.github.io/game/corolla.webp'; // Resmin yolunu buraya yazın
+carImage.src = '/assets/corolla.webp'; // Resmin yolunu buraya yazın
 
 function drawCar() {
   ctx.drawImage(carImage, car.x, car.y, CAR_WIDTH, CAR_HEIGHT);
@@ -101,15 +101,15 @@ function drawObstacles() {
 }
 
 const obstacleData = [
-  { src: 'https://sercankulcu.github.io/game/kadjar.webp', speed: 0.90 },
-  { src: 'https://sercankulcu.github.io/game/porsche-911.webp', speed: 0.85 },
-  { src: 'https://sercankulcu.github.io/game/bugatti.webp', speed: 0.80 },
-  { src: 'https://sercankulcu.github.io/game/lamborghini.webp', speed: 0.75 },
-  { src: 'https://sercankulcu.github.io/game/lotus.webp', speed: 0.70 },
-  { src: 'https://sercankulcu.github.io/game/barrier.webp', speed: 0.95 },
-  { src: 'https://sercankulcu.github.io/game/duba.webp', speed: 0.95 },
-  { src: 'https://sercankulcu.github.io/game/firewood.webp', speed: 0.95 },
-  { src: 'https://sercankulcu.github.io/game/rock.webp', speed: 0.95 }
+  { src: '/assets/kadjar.webp', speed: 0.90 },
+  { src: '/assets/porsche-911.webp', speed: 0.85 },
+  { src: '/assets/bugatti.webp', speed: 0.80 },
+  { src: '/assets/lamborghini.webp', speed: 0.75 },
+  { src: '/assets/lotus.webp', speed: 0.70 },
+  { src: '/assets/barrier.webp', speed: 0.95 },
+  { src: '/assets/duba.webp', speed: 0.95 },
+  { src: '/assets/firewood.webp', speed: 0.95 },
+  { src: '/assets/rock.webp', speed: 0.95 }
 ];
 
 const obstacleImages = obstacleData.map(data => {

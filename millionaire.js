@@ -1,4 +1,4 @@
-import { questions, prizes } from 'https://sercankulcu.github.io/game/millionaire.js';
+import { questions, prizes } from './data/millionaire.js';
 
 let currentQuestion = 0;
 let usedLifelines = [];

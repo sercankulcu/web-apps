@@ -1,4 +1,4 @@
-import { wordsSixLetters as words, allwordsSixLetters as allwords } from 'https://sercankulcu.github.io/game/words-six-letters.js';
+import { wordsSixLetters as words, allwordsSixLetters as allwords } from './data/words-six-letters.js';
 
 const WORD_LENGTH = 6;
 const MAX_GUESSES = 6;

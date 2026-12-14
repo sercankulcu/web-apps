@@ -1,7 +1,7 @@
-import { wordsSevenLetters as words, allwordsSevenLetters } from 'https://sercankulcu.github.io/game/words-seven-letters.js';
-import { allwordsSixLetters } from 'https://sercankulcu.github.io/game/words-six-letters.js';
-import { allwordsFiveLetters } from 'https://sercankulcu.github.io/game/words-five-letters.js';
-import { allwordsFourLetters } from 'https://sercankulcu.github.io/game/words-four-letters.js';
+import { wordsSevenLetters as words, allwordsSevenLetters } from './data/words-seven-letters.js';
+import { allwordsSixLetters } from './data/words-six-letters.js';
+import { allwordsFiveLetters } from './data/words-five-letters.js';
+import { allwordsFourLetters } from './data/words-four-letters.js';
 
 const allwords = allwordsFourLetters.concat(allwordsFiveLetters, allwordsSixLetters, allwordsSevenLetters);
 let selectedWord = '';

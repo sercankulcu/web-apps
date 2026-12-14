@@ -101,7 +101,7 @@ function spawnTarget() {
     else animal = 'hedgehog'; // Kirpi
   }
 
-  target.style.backgroundImage = `url(https://sercankulcu.github.io/game/${animal}.webp)`; // Hayvan resmini belirle
+  target.style.backgroundImage = `url(/assets/${animal}.webp)`; // Hayvan resmini belirle
 
   let targetCreationTime = Date.now();
 

@@ -60,11 +60,11 @@ function createPlayers() {
     });
     players = [];
 
-    const playerImages = ['https://sercankulcu.github.io/game/squid/120.png',
-        'https://sercankulcu.github.io/game/squid/067.png',
-        'https://sercankulcu.github.io/game/squid/001.png',
-        'https://sercankulcu.github.io/game/squid/230.png',
-        'https://sercankulcu.github.io/game/squid/456.png'];
+    const playerImages = ['/assets/squid/player-120.svg',
+        '/assets/squid/player-067.svg',
+        '/assets/squid/player-001.svg',
+        '/assets/squid/player-230.svg',
+        '/assets/squid/player-456.svg'];
 
     for (let i = 0; i < numberOfPlayers; i++) {
         const player = document.createElement('div');

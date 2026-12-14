@@ -1,4 +1,4 @@
-import { countries } from 'https://sercankulcu.github.io/game/flagquiz.js';
+import { countries } from './data/flagquiz.js';
 
 let score = 0;
 let scoreDisplay = document.getElementById("score");

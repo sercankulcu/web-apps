@@ -1,4 +1,14 @@
-import { positions, modes, tarotDeck, cardMeanings, translations } from 'https://sercankulcu.github.io/game/tarot/tarot.js';
+import { positions, modes, tarotDeck, cardMeanings, translations } from './data/tarot.js';
+
+// Yorumlar Türkçe ve İngilizce; öbür dillerde İngilizce gösterilir.
+function pick(byLanguage) {
+  return byLanguage[currentLanguage] || byLanguage.en;
+}
+
+function cardName(card) {
+  const i = tarotDeck.en.indexOf(card);
+  return currentLanguage === 'tr' && i >= 0 ? tarotDeck.tr[i] : card;
+}
 
 let currentLanguage = 'tr';
 let drawnCards = [];
@@ -43,12 +53,12 @@ function drawCards() {
         <div class="card-front"></div>
         <div class="card-back"></div>
     `;
-    cardElement.querySelector('.card-front').style.backgroundImage = `url(https://sercankulcu.github.io/game/tarot/${card.toLowerCase().replace(/ /g, '-')}.jpg)`;
+    cardElement.querySelector('.card-front').style.backgroundImage = `url(/assets/tarot/${card.toLowerCase().replace(/ /g, '-')}.jpg)`;
     cardElement.addEventListener('click', () => flipCard(cardElement, card));
     cardContainer.appendChild(cardElement);
   }
 
-  reading.textContent = translations[currentLanguage].clickToReveal;
+  reading.textContent = pick(translations).clickToReveal;
 }
 
 function flipCard(cardElement, card) {
@@ -68,8 +78,8 @@ function updateReading(card) {
   }
 
   if (flippedCards.length > 0) {
-    reading.innerHTML += `<h3><center>${positions[currentLanguage][flippedCards.length - 1]} </center></h3>`;
-    reading.innerHTML += `<p><strong>${card}:</strong> ${cardMeanings[card][currentLanguage][modes[flippedCards.length - 1]]}</p>`;
+    reading.innerHTML += `<h3><center>${pick(positions)[flippedCards.length - 1]} </center></h3>`;
+    reading.innerHTML += `<p><strong>${cardName(card)}:</strong> ${pick(cardMeanings[card])[modes[flippedCards.length - 1]]}</p>`;
   }
 }
 
@@ -80,8 +90,8 @@ function updateReadingLanguage() {
   if (flippedCards.length > 0) {
     reading.innerHTML = '';
     drawnCardsClicked.forEach((card, index) => {
-      reading.innerHTML += `<h3><center>${positions[currentLanguage][index]} </center></h3>`;
-      reading.innerHTML += `<p><strong>${card}:</strong> ${cardMeanings[card][currentLanguage][modes[index]]}</p>`;
+      reading.innerHTML += `<h3><center>${pick(positions)[index]} </center></h3>`;
+      reading.innerHTML += `<p><strong>${cardName(card)}:</strong> ${pick(cardMeanings[card])[modes[index]]}</p>`;
     });
   }
 }
@@ -125,7 +135,7 @@ function shareNative() {
 
 function updateLanguage(lang) {
   currentLanguage = lang;
-  document.getElementById('title').textContent = translations[currentLanguage].title;
+  document.getElementById('title').textContent = pick(translations).title;
 
   document.querySelectorAll('.language-flag').forEach(flag => {
     flag.classList.remove('active');
@@ -135,7 +145,7 @@ function updateLanguage(lang) {
   });
 
   const reading = document.getElementById('reading');
-  reading.textContent = translations[currentLanguage].clickToReveal;
+  reading.textContent = pick(translations).clickToReveal;
 
   updateReadingLanguage();
 }
